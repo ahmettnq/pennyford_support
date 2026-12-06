@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A gift for you in Pennyford</title>
+<meta name="description" content="A friend sent you free coins in Pennyford, a cozy city builder for iPhone and iPad.">
+<meta property="og:title" content="🎁 A gift for you in Pennyford">
+<meta property="og:description" content="A friend sent you free coins. Tap to claim them in Pennyford, the cozy city builder.">
+<meta property="og:image" content="https://ahmettnq.github.io/pennyford_support/assets/icon.png">
+<meta name="apple-itunes-app" content="app-id=6842165669">
+<link rel="icon" href="assets/icon.png"><link rel="stylesheet" href="style.css">
+<style>
+.gift{text-align:center}.gift .big{font-size:64px;margin:8px 0 0}
+.btn{display:block;margin:14px auto;max-width:320px;padding:14px 18px;border-radius:16px;font-weight:700;font-size:18px;text-decoration:none;border:3px solid #6b4423;box-shadow:0 4px 0 #6b4423}
+.open{background:linear-gradient(#8fd35f,#5fb43a);color:#fff}.store{background:#fffaf0;color:#3b2a1a}
+.steps{text-align:left;max-width:360px;margin:18px auto}.code{font-family:ui-monospace,monospace;letter-spacing:2px}
+</style></head><body>
+<header><img class="logo" src="assets/logo.png" alt="Pennyford, cozy city builder"></header>
+<main class="gift">
+<p class="big">🎁</p>
+<h1 id="h">A friend sent you free coins!</h1>
+<p id="sub">Open Pennyford to add them to your town.</p>
+<a class="btn open" id="open" href="pennyford://gift">Open Pennyford and claim</a>
+<a class="btn store" href="https://apps.apple.com/app/id6842165669">Get Pennyford on the App Store</a>
+<div class="steps">
+<p><strong>New to Pennyford?</strong></p>
+<p>1. Install it from the App Store (it's free).<br>2. Open it once.<br>3. Come back to this page and tap <em>Open Pennyford and claim</em>.</p>
+<p class="muted">Works on iPhone and iPad. Each gift can be claimed once on your device. Gift <span class="code" id="c"></span></p>
+</div>
+<nav><a href="index.html">Support</a><a href="privacy.html">Privacy Policy</a></nav>
+</main>
+<footer>&copy; 2026 TNQ Nexus</footer>
+<script>
+var c=(location.hash||'').slice(1).toUpperCase();
+if(/^[A-Z2-9]{8}-[A-Z2-9]{2}$/.test(c)){document.getElementById('open').href='pennyford://gift/'+c;document.getElementById('c').textContent=c}
+else{document.getElementById('h').textContent='This gift link looks incomplete';document.getElementById('sub').textContent='Ask your friend to send it again, or get Pennyford below.';document.getElementById('open').style.display='none'}
+</script>
+</body></html>
